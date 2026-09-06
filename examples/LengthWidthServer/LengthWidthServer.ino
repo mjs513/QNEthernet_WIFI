@@ -90,21 +90,16 @@ void setup() {
     // Wait for Serial
   }
   printf("Starting...\r\n");
-  printf("Please Wait...\n");
-
 
   printf("Starting Ethernet with DHCP...\r\n");
   if (!Ethernet.begin()) {
     printf("Failed to start Ethernet\r\n");
     return;
   }
-
   // Unlike the Arduino API (which you can still use), QNEthernet uses
   // the Teensy's internal MAC address by default, so we can retrieve
-  // it here.
-  //
-  // Note: With WIFI we need setup the WIFI first to get the MAC address.
-  //
+  // it here. WIFI requires starting Ethernet first before retrieving
+  // the MAC address.
   uint8_t mac[6];
   Ethernet.macAddress(mac);  // This is informative; it retrieves, not sets
   printf("MAC = %02x:%02x:%02x:%02x:%02x:%02x\r\n",

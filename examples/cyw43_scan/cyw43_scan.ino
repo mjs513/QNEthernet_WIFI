@@ -17,9 +17,9 @@
 // LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 // OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 // SOFTWARE.
-// =====================================================================
-// = Modified for testing with Dogbone06 CYW4343W board and T4.1/DB5   =
-// =====================================================================
+// ===============================================================================
+// = Modified for testing with Dogbone06 CYW4343W/CYW43439 boards and T4.1/DB5   =
+// ===============================================================================
 
 #include <QNEthernet.h>
 #include "../src/qnethernet/drivers/cyw4343w/src/cyw43_T4_SDIO.h"
@@ -109,7 +109,6 @@ void loop() {
   }
 
   Serial.printf("Scan complete\n");
-
 //  waitForInput();
   Serial.printf("Wait for next scan...\n");
   delay(5000);

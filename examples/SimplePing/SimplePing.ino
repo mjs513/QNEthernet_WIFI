@@ -54,9 +54,9 @@ void setup() {
   while (!Serial && (millis() < 4000)) {
     // Wait for Serial
   }
-
   printf("Starting...\r\n");
-  printf("Please Wait...\n");
+
+  printf("Starting Ethernet with DHCP...\r\n");
   if (!Ethernet.begin()) {
     printf("Failed to start Ethernet\r\n");
     return;

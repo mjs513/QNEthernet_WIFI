@@ -80,14 +80,13 @@ void setup() {
   while (!Serial && (millis() < 4000)) {
     // Wait for Serial
   }
-
   printf("Starting...\r\n");
-  printf("Please Wait...\n");
+
+  printf("Starting Ethernet with DHCP...\r\n");
   if (!Ethernet.begin()) {
     printf("Failed to start Ethernet\r\n");
     return;
   }
-
   uint8_t mac[6];
   Ethernet.macAddress(mac);  // This is informative; it retrieves, not sets
   printf("MAC = %02x:%02x:%02x:%02x:%02x:%02x\r\n",
@@ -107,6 +106,7 @@ void setup() {
   printf("    Gateway     = %u.%u.%u.%u\r\n", ip[0], ip[1], ip[2], ip[3]);
   ip = Ethernet.dnsServerIP();
   printf("    DNS         = %u.%u.%u.%u\r\n", ip[0], ip[1], ip[2], ip[3]);
+
   printf("\r\n");
 
   // Fill the payload with some data

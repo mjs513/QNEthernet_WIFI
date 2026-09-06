@@ -73,7 +73,6 @@ void setup() {
     // Wait for Serial
   }
   printf("Starting...\r\n");
-  printf("Please Wait...\n");
 
 
   // Get an IP address

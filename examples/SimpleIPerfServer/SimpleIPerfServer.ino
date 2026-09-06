@@ -87,13 +87,13 @@ void setup() {
     return;
   }
 
+  // Start the server
+  printf("Listening on port %" PRIu16 "...\r\n", kPort);
+  server.begin();
   const uint8_t* const mac = Ethernet.macAddress();
   printf("MAC = %02x:%02x:%02x:%02x:%02x:%02x\r\n",
          mac[0], mac[1], mac[2], mac[3], mac[4], mac[5]);
 
-  // Start the server
-  printf("Listening on port %" PRIu16 "...\r\n", kPort);
-  server.begin();
 }
 
 // Main program loop.
